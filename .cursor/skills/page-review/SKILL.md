@@ -15,6 +15,8 @@ Coordinate the specialist skills for this personal site. Run them in parallel wh
 3. `page-quality-review` — content, trust, accessibility, and completeness
 4. `page-visibility` — search, sharing, and discovery
 
+When the user asked about SEO, design style, Search Console, or AI citations, also run `.cursor/skills/seo-lead/SKILL.md` and its subagents in `.cursor/agents/`.
+
 Then combine the results into one ranked plan:
 
 - Fix anything that makes the site look unfinished or broken

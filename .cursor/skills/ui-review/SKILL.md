@@ -50,3 +50,5 @@ Return:
 3. Interaction bugs with repro steps
 4. Screenshot paths
 5. Top UI fixes by first-impression impact
+
+For style direction, also use the `design-direction` subagent in `.cursor/agents/design-direction.md`. Keep the current editorial look unless the user asks to restyle the site.

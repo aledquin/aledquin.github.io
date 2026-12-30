@@ -51,3 +51,5 @@ Return:
 5. Tactics to avoid
 
 If the user also asked about page quality, run `page-quality-review` as well.
+
+For a deeper search review, hand off to `.cursor/skills/seo-lead/SKILL.md`. That lead runs `technical-seo`, `structured-data`, `content-seo`, `geo-citations`, `design-direction`, `accessibility`, `performance`, and `measurement`.
